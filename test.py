@@ -5,16 +5,16 @@ from indian_stopwords import (
     highlight_stopwords
 )
 
-text = "I am going to the school and I will meet you there"
+text = "నేను హైదరాబాద్ కి వెళ్తున్నాను"
 
 print("=== Stopwords ===")
-print(get_stopwords("english"))
+print(get_stopwords("telugu"))
 
 print("\n=== Filtered Text ===")
-print(remove_stopwords(text, "english"))
+print(remove_stopwords(text, "telugu"))
 
 print("\n=== Stopword Count ===")
-print(count_stopwords(text, "english"))
+print(count_stopwords(text, "telugu"))
 
 print("\n=== Highlighted Text ===")
-print(highlight_stopwords(text, "english"))
+print(highlight_stopwords(text, "telugu"))
